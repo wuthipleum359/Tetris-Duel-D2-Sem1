@@ -9,13 +9,13 @@ A hardware-implemented two-player **Tetris Duel** game built using **VHDL on FPG
 - **Inter-Board & Display Communication (`fpga_comm_controller.vhd`, `display_uart_controller.vhd`, `uart_tx_9600.vhd`, `uart_rx_9600.vhd`, `UART_Tx.vhd`):** Handles 9600-baud UART serial communication for multiplayer state synchronization and display data transmission.
 - **Audio & 7-Segment Output (`tetris_audio_controller.vhd`, `seven_segment_display.vhd`):** Drives real-time sound effects and 7-segment score/status displays directly from hardware logic.
 
-### Microcontroller Interface (Arduino)
+### Arduino Interface (C/C++)
 - **Display & Peripheral Driver (`tetris_duel.ino`):** Receives game board and status packets from the FPGA over UART to render visuals and handle external peripheral I/O.
 
 ## Tech Stack
-- **Hardware Description Language:** VHDL
+- **Digital Logic:** FPGA (VHDL)
 - **Microcontroller:** Arduino (C/C++)
-- **Communication Protocols:** UART (9600 baud)
+- **Communication Protocol:** UART (9600 baud)
 - **Tools:** Xilinx ISE / FPGA Toolchain, Arduino IDE
 
 ---

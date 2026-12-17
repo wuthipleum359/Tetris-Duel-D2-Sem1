@@ -34,7 +34,7 @@ A two-player hardware **Tetris Duel** game implemented on **Xilinx Spartan-6 (`X
 - `3. Design Document/TetrisDuelDesignDoc.pdf` — Full design report (architecture, 3D enclosure, module breakdown, testing)
 - `3. Design Document/2nd Layer.pdf` — 2nd-layer circuit diagram
 - `1. Proposal/TetrisDuelProposal.pdf` — Project proposal
-- `2. Brochure/Tetris_Brochure.pdf` — Project brochure *(update path if keeping original folder/file name)*
+- `2. Broshure/Trtris Brochure.pdf` — Project brochure
 
 ## Getting Started
 1. Synthesize all `.vhd` files in `Source Code/` with `tetris_top.vhd` as the top-level module in **Xilinx ISE** targeting **Spartan-6 (`XC6SLX9`)**, and assign your board's pin constraints (`.ucf` is not included in this repository).
